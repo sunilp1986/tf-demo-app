@@ -6,9 +6,13 @@ terraform {
   }
 }
 
-provider "random" {}
+provider "random" {
+  version = "~> 2.3"
+}
 
-provider "local" {}
+provider "local" {
+  version = "~> 1.4"
+}
 
 module "pets" {
   source = "git::https://github.com/sunilp1986/terraform-demo-pets.git?ref=v1.0.0"
